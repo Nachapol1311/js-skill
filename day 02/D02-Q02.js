@@ -7,19 +7,19 @@ if (score < 0 || score > 100){
 else{
 
     if (score >= 0 && score < 50){
-        grade = 'F'
+        grade = 'F';
     }
     else if (score >= 50 && score < 60){
-        grade = 'D'
+        grade = 'D';
     }
     else if (score >= 60 && score < 70){
-        grade = 'C'
+        grade = 'C';
     }
     else if (score >= 70 && score < 80){
-        grade = 'B'
+        grade = 'B';
     }
     else{
-        grade = 'A'
+        grade = 'A';
     }
 
     console.log(`Score: ${score}`);
