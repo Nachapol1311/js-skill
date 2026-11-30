@@ -12,7 +12,7 @@ else {
         discount = total * 0.15;
     }
     else if (total >= 1000){
-        discount = total * 0.1
+        discount = total * 0.1;
     }
     else {
         discount = 0;
