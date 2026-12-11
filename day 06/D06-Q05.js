@@ -29,7 +29,6 @@ const bankAccount = {
             }
             else {
                 console.log("Insufficient Balance");
-            
             }           
         }
     },
